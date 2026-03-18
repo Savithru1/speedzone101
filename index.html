@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedZone Cars - Car Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav id="mainNav">
+            <div class="nav-container">
+                <h2 class="logo">🚗 SpeedZone</h2>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="cars.html">Our Cars</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span class="highlight">SpeedZone</span> Cars</h1>
+            <p class="hero-text">Your dream car is waiting for you. We have the best collection of luxury, sports, and everyday cars at the most competetive prices in the city.</p>
+            <!-- not sure if this is the right way to add spacing -->
+            <br>
+            <a href="cars.html" class="btn-primary">Browse Cars</a>
+            <a href="contact.html" class="btn-secondary">Book a Test Drive</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Featured Cars -->
+        <section class="featured-section" id="featured">
+            <h2 class="section-title">⭐ Featured Cars</h2>
+            <p class="section-sub">Check out our top picks this month</p>
+
+            <div class="cars-grid">
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=400&h=250&fit=crop" alt="Mercedes Benz AMG GT" class="car-img">
+                    <h3>Mercedes AMG GT</h3>
+                    <p class="car-price">₹2,45,00,000</p>
+                    <p>A luxury sports car with incredible performance and style.</p>
+                </div>
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=400&h=250&fit=crop" alt="Ferrari 488" class="car-img">
+                    <h3>Ferrari 488 GTB</h3>
+                    <p class="car-price">₹3,80,00,000</p>
+                    <p>Italian supercar that turns heads everywhere it goes.</p>
+                </div>
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=250&fit=crop" alt="BMW M4" class="car-img">
+                    <h3>BMW M4 Competition</h3>
+                    <p class="car-price">₹1,53,00,000</p>
+                    <p>German engineering at its finest. Pure driving pleasure.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-section">
+            <h2 class="section-title">Why Choose SpeedZone?</h2>
+            <div class="why-container">
+                <div class="why-text">
+                    <ol class="why-list">
+                        <li><strong>Best Prices</strong> - We offer the most competetive prices in town</li>
+                        <li><strong>Certified Cars</strong> - Every car goes through 150 point inspection</li>
+                        <li><strong>Easy Financing</strong> - Get loans at lowest interest rates</li>
+                        <li><strong>Free Service</strong> - 2 years of free servicing on all cars</li>
+                        <li><strong>Exchange Offers</strong> - Best value for your old car</li>
+                    </ol>
+                </div>
+                <div class="why-image">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500&h=350&fit=crop" alt="Luxury car showroom">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">About Us</h2>
+            <p class="about-text">
+                SpeedZone Cars was established in 2015 and has been serving car enthusiasts for over 9 years. 
+                We are located in Hyderabad and have the largest showroom in the city with over 
+                <strong>200+ cars</strong> on display at any given time.
+            </p>
+            <p class="about-text">
+                Our team of experts will help you find the perfect car that fits your budget and lifestyle.
+                Whether you're looking for a daily commuter or a weekend sports car, we got you covered!
+            </p>
+
+            <!-- showroom videos -->
+            <h3 class="video-heading">📹 Take a Look Inside Our Showroom</h3>
+
+            <div class="video-gallery">
+                <!-- main player -->
+                <div class="video-player">
+                    <video id="mainVideo" controls>
+                        <source src="Car Showroom Stock Videos 16085 HD 4K Footage Clips.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="video-caption" id="videoTitle">Our showroom walkthrough</p>
+                </div>
+
+                <!-- preview thumbnails -->
+                <div class="video-previews">
+                    <div class="preview-item active-preview" onclick="changeVideo('Car Showroom Stock Videos 16085 HD 4K Footage Clips.mp4', 'Our showroom walkthrough', this)">
+                        <video muted><source src="Car Showroom Stock Videos 16085 HD 4K Footage Clips.mp4" type="video/mp4"></video>
+                        <p>Showroom Tour</p>
+                    </div>
+                    <div class="preview-item" onclick="changeVideo('A new car showroom. of car dealers Service shops and new car sal.mp4', 'Inside the dealership', this)">
+                        <video muted><source src="A new car showroom. of car dealers Service shops and new car sal.mp4" type="video/mp4"></video>
+                        <p>Dealership</p>
+                    </div>
+                    <div class="preview-item" onclick="changeVideo('Close-up of a luxury blue car in a car showroom Stock Video.mp4', 'Luxury car close-up', this)">
+                        <video muted><source src="Close-up of a luxury blue car in a car showroom Stock Video.mp4" type="video/mp4"></video>
+                        <p>Luxury Close-up</p>
+                    </div>
+                    <div class="preview-item" onclick="changeVideo('A car dealership with a full inventory in the parking lot in an.mp4', 'Our full car inventory', this)">
+                        <video muted><source src="A car dealership with a full inventory in the parking lot in an.mp4" type="video/mp4"></video>
+                        <p>Full Inventory</p>
+                    </div>
+                    <div class="preview-item" onclick="changeVideo('Exotic car collection showcasing luxury supercars in vivid color.mp4', 'Exotic car collection', this)">
+                        <video muted><source src="Exotic car collection showcasing luxury supercars in vivid color.mp4" type="video/mp4"></video>
+                        <p>Exotic Cars</p>
+                    </div>
+                    <div class="preview-item" onclick="changeVideo('Time lapse of salesman customers in busy car dealership. Stock V.mp4', 'A busy day at SpeedZone', this)">
+                        <video muted><source src="Time lapse of salesman customers in busy car dealership. Stock V.mp4" type="video/mp4"></video>
+                        <p>Busy Day</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showroom Hours Table -->
+        <section class="hours-section">
+            <h2 class="section-title">🕐 Showroom Hours</h2>
+            <table class="hours-table" id="hoursTable">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Opening Time</th>
+                        <th>Closing Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>9:00 AM</td>
+                        <td>8:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>9:00 AM</td>
+                        <td>8:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>9:00 AM</td>
+                        <td>8:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>9:00 AM</td>
+                        <td>8:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>9:00 AM</td>
+                        <td>9:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>10:00 AM</td>
+                        <td>6:00 PM</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td class="closed-day">Closed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Brands We Sell -->
+        <section class="brands-section">
+            <h2 class="section-title">Brands We Deal In</h2>
+            <ul class="brands-list">
+                <li><a href="cars.html#mercedes">Mercedes-Benz</a></li>
+                <li><a href="cars.html#bmw">BMW</a></li>
+                <li><a href="cars.html#audi">Audi</a></li>
+                <li><a href="cars.html#ferrari">Ferrari</a></li>
+                <li><a href="cars.html#lamborghini">Lamborghini</a></li>
+                <li><a href="cars.html#porsche">Porsche</a></li>
+                <li><a href="cars.html#toyota">Toyota</a></li>
+                <li><a href="cars.html#honda">Honda</a></li>
+                <li><a href="cars.html#hyundai">Hyundai</a></li>
+                <li><a href="cars.html#maruti">Maruti Suzuki</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>🚗 SpeedZone Cars</h3>
+                <p>Your trusted car dealership since 2015.<br>Located in Hyderabad, India.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cars.html">Our Cars</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p>Email: info@speedzonecars.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Address: Road No. 36, Jubilee Hills, Hyderabad</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 SpeedZone Cars. All rights reserved. | Made for FWD project</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
